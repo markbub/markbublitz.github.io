@@ -34,6 +34,16 @@
       text-align: center;
     }
 
+    .headshot {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 3px solid var(--accent);
+      margin-bottom: 16px;
+    }
+
     header h1 {
       font-size: clamp(2rem, 5vw, 3rem);
       font-weight: 700;
@@ -284,6 +294,7 @@
 <body>
 
   <header>
+    <img src="photo.jpg" alt="Mark Bublitz" class="headshot" />
     <h1>Mark Bublitz</h1>
     <p class="title">Director of Data Analytics</p>
     <p class="location">Los Angeles, CA</p>
